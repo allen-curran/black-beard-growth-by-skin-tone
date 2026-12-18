@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://allen-curran.github.io/black-beard-growth-by-skin-tone/sitemap.xml
