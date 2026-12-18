@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://allen-curran.codeberg.page/choose-right-facial-hair-dye-usa/sitemap.xml
+Sitemap: https://allen-curran.github.io/black-beard-growth-by-skin-tone/sitemap.xml
